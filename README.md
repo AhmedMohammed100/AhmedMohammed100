@@ -25,7 +25,7 @@ QBC is an independently developed blockchain project focused on exploring a new 
 
 Tech focus: Blockchain Engineering · Cryptography · Post-Quantum Security
 
-"Explore QBC Repository" (https://github.com/YOUR_USERNAME/quantum-resistant-blockchain)
+"Explore QBC Repository" (https://github.com/AhmedMohammed100/quantum-resistant-blockchain)
 
 💎 CenDeFi — Decentralized Wallet Ecosystem
 
