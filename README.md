@@ -51,28 +51,28 @@ A modern learning platform focused on creating better digital learning and commu
 
 Languages
 
-"JavaScript" https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black
-"Python" https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white
-"Solidity" https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white
+"JavaScript" (https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+"Python" (https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+"Solidity" (https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
 
 Frameworks & Development
 
-"React" https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB
-"React Native" https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB
-"Node.js" https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white
-"MongoDB" https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white
+"React" (https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+"React Native" (https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+"Node.js" (https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+"MongoDB" (https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
 Blockchain & Cryptography
 
-"Ethereum" https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white
-"Solidity" https://img.shields.io/badge/Smart_Contracts-363636?style=for-the-badge&logo=solidity&logoColor=white
-"Cryptography" https://img.shields.io/badge/Cryptography-00599C?style=for-the-badge&logo=letsencrypt&logoColor=white
+"Ethereum" (https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white)
+"Solidity" (https://img.shields.io/badge/Smart_Contracts-363636?style=for-the-badge&logo=solidity&logoColor=white)
+"Cryptography" (https://img.shields.io/badge/Cryptography-00599C?style=for-the-badge&logo=letsencrypt&logoColor=white)
 
 Tools
 
-"Git" https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white
-"GitHub" https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white
-"VS Code" https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white
+"Git" (https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+"GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+"VS Code" (https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
